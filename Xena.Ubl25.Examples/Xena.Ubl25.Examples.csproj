@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Xena.Ubl25\Xena.Ubl25.csproj" />
+    <ProjectReference Include="..\Xena.Ubl25.CodeLists\Xena.Ubl25.CodeLists.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\Xena.Ubl25.Tests\Resources\oasis\UBL-Invoice-2.1-Example.xml" Link="UBL-Invoice-2.1-Example.xml" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
