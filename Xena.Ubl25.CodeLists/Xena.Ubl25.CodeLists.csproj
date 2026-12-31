@@ -11,7 +11,7 @@
     <Authors>Jakub Vrbata</Authors>
     <Copyright>Copyright 2026 Jakub Vrbata. Port of ph-ubl, Copyright 2014-2026 Philip Helger. UBL code lists Copyright OASIS Open 2026.</Copyright>
     <Description>The 11 code lists of OASIS UBL 2.5 (currencies, countries, languages, units of measure, payment means, MIME types, transport modes…) for .NET: an enum per list and every column of every row. A .NET port of ph-ubl25-codelists. The OASIS schemas and code lists inside keep their own terms (see NOTICE).</Description>
-    <PackageTags>ubl;ubl25;ubl-2.5;oasis;codelist;genericode;currency;unit-of-measure;unlocode;einvoice</PackageTags>
+    <PackageTags>ubl;ubl25;ubl-2.5;oasis;codelist;genericode;currency;unit-of-measure;einvoice</PackageTags>
     <PackageProjectUrl>https://github.com/vrbyjimmy/Xena.Ubl25</PackageProjectUrl>
     <RepositoryUrl>https://github.com/vrbyjimmy/Xena.Ubl25.git</RepositoryUrl>
     <RepositoryType>git</RepositoryType>

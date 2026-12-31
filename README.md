@@ -219,4 +219,4 @@ dotnet run --project tools/Xena.Ubl.CodeGen -- tools/ubl25-codelists.codegen.jso
 
 ## License
 
-Apache License 2.0, see [LICENSE](https://github.com/vrbyjimmy/Xena.Ubl25/blob/main/LICENSE). The UBL schemas and code lists are Copyright OASIS Open, the XML Signature schema W3C and the XAdES schemas ETSI, under their own terms: see [NOTICE](https://github.com/vrbyjimmy/Xena.Ubl25/blob/main/NOTICE) (in the package too).
+Apache License 2.0, see [LICENSE](https://github.com/vrbyjimmy/Xena.Ubl25/blob/main/LICENSE). The UBL schemas and code lists are Copyright OASIS Open, the XML Signature schemas W3C, the XAdES schemas ETSI and the CCTS schema module UN/CEFACT, under their own terms: see [NOTICE](https://github.com/vrbyjimmy/Xena.Ubl25/blob/main/NOTICE) (in the package too).

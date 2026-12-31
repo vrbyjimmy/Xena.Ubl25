@@ -3,7 +3,7 @@ using Xena.Ubl25.Documents;
 
 namespace Xena.Ubl25.Helpers;
 
-/// <summary>Makes an invoice of a credit note (a port of UBL21CreditNoteHelper of ph-ubl). No value or sign is changed.</summary>
+/// <summary>Makes an invoice of a credit note (a port of UBL25CreditNoteHelper of ph-ubl). No value or sign is changed.</summary>
 public static class Ubl25CreditNoteHelper
 {
     /// <summary>Credit note member name -> invoice member name.</summary>
